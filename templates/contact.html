@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - Gurmol Sohi{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <!-- Page Header -->
+    <div class="row mb-5">
+        <div class="col-12 text-center">
+            <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+            <p class="lead text-muted">
+                I'd love to hear from you! Whether you're interested in collaboration, mentorship, or just want to connect.
+            </p>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Contact Form -->
+        <div class="col-lg-8 mx-auto">
+            <div class="card border-0 bg-secondary">
+                <div class="card-body p-5">
+                    <h3 class="fw-bold mb-4 text-center">Send Me a Message</h3>
+                    
+                    <form method="POST" action="{{ url_for('contact') }}">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="form-label">Subject</label>
+                                <select class="form-select" id="subject" name="subject" required>
+                                    <option value="">Choose a subject...</option>
+                                    <option value="collaboration">Collaboration Opportunity</option>
+                                    <option value="mentorship">Mentorship Request</option>
+                                    <option value="speaking">Speaking Engagement</option>
+                                    <option value="networking">Networking</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="6" 
+                                         placeholder="Tell me about your project, question, or how I can help you..." required></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alternative Contact Methods -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <h3 class="fw-bold mb-4 text-center">Other Ways to Connect</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 bg-primary bg-opacity-10 h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fab fa-linkedin fa-3x text-primary mb-3"></i>
+                            <h5 class="fw-bold">LinkedIn</h5>
+                            <p class="text-muted mb-3">Connect with me professionally and see my latest updates.</p>
+                            <a href="https://www.linkedin.com/in/gurmol-s/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-external-link-alt me-1"></i>Connect
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card border-0 bg-info bg-opacity-10 h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-calendar-alt fa-3x text-info mb-3"></i>
+                            <h5 class="fw-bold">Book a Session</h5>
+                            <p class="text-muted mb-3">Schedule a one-on-one mentorship or consultation session.</p>
+                            <a href="https://topmate.io/gurmol_singh" target="_blank" class="btn btn-info">
+                                <i class="fas fa-clock me-1"></i>Schedule
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card border-0 bg-success bg-opacity-10 h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fab fa-github fa-3x text-success mb-3"></i>
+                            <h5 class="fw-bold">GitHub</h5>
+                            <p class="text-muted mb-3">Check out my code repositories and contribute to projects.</p>
+                            <a href="https://github.com/gu12934" target="_blank" class="btn btn-success">
+                                <i class="fas fa-code me-1"></i>View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Response Time Information -->
+    <div class="row mt-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card border-0 bg-warning bg-opacity-10">
+                <div class="card-body text-center p-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-clock me-2"></i>Response Time
+                    </h5>
+                    <p class="mb-0">
+                        I typically respond to messages within 24-48 hours. For urgent matters, 
+                        please connect with me on <a href="https://www.linkedin.com/in/gurmol-s/" target="_blank" class="text-decoration-none">LinkedIn</a> 
+                        or schedule a direct session on <a href="https://topmate.io/gurmol_singh" target="_blank" class="text-decoration-none">Topmate</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Location & Availability -->
+    <div class="row mt-5">
+        <div class="col-12 text-center">
+            <div class="card border-0 bg-dark">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-map-marker-alt me-2"></i>Based in Calgary, Alberta, Canada
+                    </h5>
+                    <p class="mb-3">
+                        Available for remote collaboration worldwide and in-person meetings in the Calgary area.
+                    </p>
+                    <p class="text-muted mb-0">
+                        <i class="fas fa-globe me-1"></i>Time Zone: Mountain Time (MT) - UTC-7/UTC-6
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

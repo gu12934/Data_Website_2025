@@ -1,0 +1,163 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Gurmol Sohi{% endblock %}
+
+{% block content %}
+<div class="hero-section py-5">
+    <div class="container">
+        <div class="row align-items-center min-vh-75">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="hero-content">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Hi, I'm Gurmol Sohi
+                    </h1>
+                    <p class="lead mb-4">
+                        A data developer, researcher, and community builder based in Calgary, Canada
+                    </p>
+                    <p class="fs-5 mb-5">
+                        Passionate about transforming data into actionable insights and building meaningful connections 
+                        within the tech community. From biological sciences to data analytics, I bring a unique 
+                        perspective to every project.
+                    </p>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
+                        <a href="{{ url_for('projects') }}" class="btn btn-primary btn-lg">
+                            <i class="fas fa-code me-2"></i>View My Projects
+                        </a>
+                        <a href="{{ url_for('experience') }}" class="btn btn-outline-secondary btn-lg">
+                            <i class="fas fa-briefcase me-2"></i>My Experience
+                        </a>
+                        <a href="{{ url_for('contact') }}" class="btn btn-outline-secondary btn-lg">
+                            <i class="fas fa-envelope me-2"></i>Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Social Media Section -->
+<div class="py-5 bg-dark">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-4">
+                <h2 class="h3 fw-bold">Connect With Me</h2>
+                <p class="text-muted">Follow my journey and connect on various platforms</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 bg-secondary">
+                    <div class="card-body text-center">
+                        <i class="fab fa-linkedin fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">LinkedIn</h5>
+                        <p class="card-text">Connect with me professionally and see my latest career updates.</p>
+                        <a href="https://www.linkedin.com/in/gurmol-s/" target="_blank" class="btn btn-outline-primary">
+                            <i class="fas fa-external-link-alt me-1"></i>View Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 bg-secondary">
+                    <div class="card-body text-center">
+                        <i class="fab fa-github fa-3x text-light mb-3"></i>
+                        <h5 class="card-title">GitHub</h5>
+                        <p class="card-text">Explore my code repositories and data science projects.</p>
+                        <a href="https://github.com/gu12934" target="_blank" class="btn btn-outline-light">
+                            <i class="fas fa-external-link-alt me-1"></i>View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 bg-secondary">
+                    <div class="card-body text-center">
+                        <i class="fab fa-medium fa-3x text-success mb-3"></i>
+                        <h5 class="card-title">Medium Blog</h5>
+                        <p class="card-text">Read about my journey from pre-med to tech and career insights.</p>
+                        <a href="https://medium.com/@gurmolsofly12/how-the-covid-pandemic-inspired-my-pivot-into-tech-8a3143354246" target="_blank" class="btn btn-outline-success">
+                            <i class="fas fa-external-link-alt me-1"></i>Read Articles
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 bg-secondary">
+                    <div class="card-body text-center">
+                        <i class="fab fa-youtube fa-3x text-danger mb-3"></i>
+                        <h5 class="card-title">YouTube Channel</h5>
+                        <p class="card-text">Watch my tech content and educational videos.</p>
+                        <a href="https://www.youtube.com/@gurmsinghtech" target="_blank" class="btn btn-outline-danger">
+                            <i class="fas fa-external-link-alt me-1"></i>Watch Videos
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 bg-secondary">
+                    <div class="card-body text-center">
+                        <i class="fas fa-calendar-alt fa-3x text-info mb-3"></i>
+                        <h5 class="card-title">Topmate Profile</h5>
+                        <p class="card-text">Schedule a one-on-one session for mentorship and advice.</p>
+                        <a href="https://topmate.io/gurmol_singh" target="_blank" class="btn btn-outline-info">
+                            <i class="fas fa-external-link-alt me-1"></i>Book Session
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 bg-secondary">
+                    <div class="card-body text-center">
+                        <i class="fas fa-chart-bar fa-3x text-warning mb-3"></i>
+                        <h5 class="card-title">Tableau Visualizations</h5>
+                        <p class="card-text">Explore my interactive data visualizations and dashboards.</p>
+                        <a href="https://public.tableau.com/app/profile/gurmol.sohi/vizzes" target="_blank" class="btn btn-outline-warning">
+                            <i class="fas fa-external-link-alt me-1"></i>View Dashboards
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Stats Section -->
+<div class="py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-6 fw-bold text-primary">5+</h3>
+                    <p class="text-muted">Years in Data</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-6 fw-bold text-primary">4+</h3>
+                    <p class="text-muted">Bootcamps Completed</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-6 fw-bold text-primary">10+</h3>
+                    <p class="text-muted">Professional Roles</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-6 fw-bold text-primary">2</h3>
+                    <p class="text-muted">Board Positions</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

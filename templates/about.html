@@ -1,0 +1,209 @@
+{% extends "base.html" %}
+
+{% block title %}About Me - Gurmol Sohi{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <!-- Page Header -->
+    <div class="row mb-5">
+        <div class="col-12 text-center">
+            <h1 class="display-4 fw-bold mb-3">About Me</h1>
+            <p class="lead text-muted">
+                My journey from pre-med to data development, and the story behind my passion for tech and community building.
+            </p>
+        </div>
+    </div>
+
+    <!-- Personal Story Section -->
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card border-0 bg-primary bg-opacity-10">
+                <div class="card-body p-5">
+                    <h2 class="fw-bold mb-4 text-center">My Story</h2>
+                    <p class="fs-5 mb-4">
+                        Gurmol Sohi is a Canadian data analyst and researcher with a background in biological sciences. 
+                        He's active in Calgary's tech startup scene and passionate about community building.
+                    </p>
+                    <p class="fs-5 mb-4">
+                        From pre-med to data development, his story inspires others to pivot boldly. The COVID-19 pandemic 
+                        became a catalyst for his career transformation, leading him to discover his passion for data science 
+                        and technology.
+                    </p>
+                    <p class="fs-5">
+                        He's a writer, hackathon innovator, and podcast guest who blends science, tech, and social impact. 
+                        His unique journey from biological sciences to data analytics brings a fresh perspective to every 
+                        project he undertakes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Values & Interests -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4 text-center">Values & Interests</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 bg-secondary h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                            <h5 class="fw-bold">Community Building</h5>
+                            <p class="text-muted">
+                                Passionate about bringing people together and creating meaningful connections 
+                                within the tech community.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 bg-secondary h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-lightbulb fa-3x text-warning mb-3"></i>
+                            <h5 class="fw-bold">Innovation</h5>
+                            <p class="text-muted">
+                                Always exploring new technologies and methodologies to solve complex 
+                                problems in creative ways.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 bg-secondary h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-hand-holding-heart fa-3x text-danger mb-3"></i>
+                            <h5 class="fw-bold">Social Impact</h5>
+                            <p class="text-muted">
+                                Committed to using data and technology to create positive change 
+                                and address real-world challenges.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Published Articles & Features -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4">
+                <i class="fas fa-newspaper me-2"></i>Published Articles & Features
+            </h2>
+            <div class="row g-4">
+                {% for article in articles %}
+                <div class="col-lg-6">
+                    <div class="card border-0 bg-secondary h-100">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-3">{{ article.title }}</h5>
+                            <p class="text-muted mb-3">{{ article.description }}</p>
+                            <a href="{{ article.url }}" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-external-link-alt me-1"></i>Read Article
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Involvement -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4">
+                <i class="fas fa-heart me-2"></i>Community Involvement
+            </h2>
+            <div class="card border-0 bg-success bg-opacity-10">
+                <div class="card-body p-4">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5 class="fw-bold mb-3">Leadership Roles</h5>
+                            <ul class="list-unstyled">
+                                {% for activity in community_activities[:4] %}
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-2"></i>{{ activity }}
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="fw-bold mb-3">Speaking & Media</h5>
+                            <ul class="list-unstyled">
+                                {% for activity in community_activities[4:] %}
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-2"></i>{{ activity }}
+                                </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Personal Interests -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4 text-center">Beyond Work</h2>
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <div class="interest-item">
+                        <i class="fas fa-microphone fa-3x text-primary mb-3"></i>
+                        <h6 class="fw-bold">Podcasting</h6>
+                        <p class="text-muted">Sharing insights and stories on various podcasts</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="interest-item">
+                        <i class="fas fa-pen-fancy fa-3x text-success mb-3"></i>
+                        <h6 class="fw-bold">Writing</h6>
+                        <p class="text-muted">Creating content about tech, career transitions, and personal growth</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="interest-item">
+                        <i class="fas fa-code fa-3x text-warning mb-3"></i>
+                        <h6 class="fw-bold">Hackathons</h6>
+                        <p class="text-muted">Participating in innovation challenges and collaborative coding events</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="interest-item">
+                        <i class="fas fa-chalkboard-teacher fa-3x text-info mb-3"></i>
+                        <h6 class="fw-bold">Mentoring</h6>
+                        <p class="text-muted">Helping others navigate career transitions and tech skills development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="row">
+        <div class="col-12 text-center">
+            <div class="card border-0 bg-dark">
+                <div class="card-body p-5">
+                    <h3 class="fw-bold mb-3">Let's Connect</h3>
+                    <p class="lead mb-4">
+                        I'm always interested in connecting with fellow data enthusiasts, entrepreneurs, 
+                        and anyone passionate about using technology for positive impact.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg">
+                            <i class="fas fa-envelope me-2"></i>Get In Touch
+                        </a>
+                        <a href="https://topmate.io/gurmol_singh" target="_blank" class="btn btn-outline-secondary btn-lg">
+                            <i class="fas fa-calendar-alt me-2"></i>Book a Session
+                        </a>
+                        <a href="https://www.linkedin.com/in/gurmol-s/" target="_blank" class="btn btn-outline-secondary btn-lg">
+                            <i class="fab fa-linkedin me-2"></i>Connect on LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

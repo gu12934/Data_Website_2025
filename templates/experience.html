@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+
+{% block title %}Experience - Gurmol Sohi{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <!-- Page Header -->
+    <div class="row mb-5">
+        <div class="col-12 text-center">
+            <h1 class="display-4 fw-bold mb-3">Professional Experience</h1>
+            <p class="lead text-muted">
+                My journey from biological sciences to data analytics, showcasing continuous learning and growth in the tech industry.
+            </p>
+        </div>
+    </div>
+
+    <!-- Professional Summary -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card border-0 bg-primary bg-opacity-10">
+                <div class="card-body p-4">
+                    <h3 class="fw-bold mb-3">Professional Summary</h3>
+                    <p class="fs-5 mb-3">
+                        Transitioned from pre-med to tech; currently working as a Business Analyst at Halo Health. 
+                        Active participant in Calgary's tech startup scene with a passion for community building and data-driven insights.
+                    </p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Hackathon participant (Cybera Electron cohort, NeuroNexus)</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Board member of Sikh Youth Calgary and Mazboot Youth Initiative</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Volunteer with various non-profits</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Podcast guest on The Rejected Pre-Med Podcast and Leaders, Innovators and Big Ideas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Education Section -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4">
+                <i class="fas fa-graduation-cap me-2"></i>Education
+            </h2>
+            <div class="row g-4">
+                {% for edu in education %}
+                <div class="col-md-6">
+                    <div class="card border-0 bg-secondary h-100">
+                        <div class="card-body">
+                            <div class="d-flex align-items-start justify-content-between mb-2">
+                                <h5 class="fw-bold">{{ edu.degree }}</h5>
+                                {% if edu.status == 'current' %}
+                                <span class="badge bg-success">Current</span>
+                                {% endif %}
+                            </div>
+                            <p class="text-primary fw-semibold mb-1">{{ edu.institution }}</p>
+                            <p class="text-muted">{{ edu.period }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootcamps & Certifications Section -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4">
+                <i class="fas fa-certificate me-2"></i>Bootcamps & Professional Development
+            </h2>
+            <div class="row g-3">
+                {% for bootcamp in bootcamps %}
+                <div class="col-md-6">
+                    <div class="card border-0 bg-warning bg-opacity-10">
+                        <div class="card-body">
+                            <h6 class="fw-bold">{{ bootcamp.program }}</h6>
+                            <p class="text-muted mb-0">{{ bootcamp.period }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Work Experience Timeline -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="fw-bold mb-4">
+                <i class="fas fa-briefcase me-2"></i>Work Experience
+            </h2>
+            <div class="timeline">
+                {% for exp in experience %}
+                <div class="timeline-item">
+                    <div class="card border-0 bg-secondary">
+                        <div class="card-body">
+                            <div class="d-flex align-items-start justify-content-between mb-2">
+                                <div>
+                                    <h5 class="fw-bold mb-1">{{ exp.title }}</h5>
+                                    <p class="text-primary fw-semibold mb-1">{{ exp.company }}</p>
+                                </div>
+                                {% if exp.status == 'current' %}
+                                <span class="badge bg-success">Current</span>
+                                {% endif %}
+                            </div>
+                            <p class="text-muted mb-2">
+                                <i class="fas fa-calendar-alt me-1"></i>{{ exp.period }}
+                            </p>
+                            <p class="mb-0">{{ exp.description }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Key Achievements -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card border-0 bg-success bg-opacity-10">
+                <div class="card-body text-center p-5">
+                    <h3 class="fw-bold mb-4">Key Achievements</h3>
+                    <div class="row">
+                        <div class="col-md-3 mb-3">
+                            <div class="achievement-item">
+                                <i class="fas fa-trophy fa-2x text-warning mb-2"></i>
+                                <h5 class="fw-bold">Hackathon Participant</h5>
+                                <p class="text-muted">Cybera Electron & NeuroNexus</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="achievement-item">
+                                <i class="fas fa-users fa-2x text-info mb-2"></i>
+                                <h5 class="fw-bold">Board Member</h5>
+                                <p class="text-muted">2+ Organizations</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="achievement-item">
+                                <i class="fas fa-podcast fa-2x text-danger mb-2"></i>
+                                <h5 class="fw-bold">Podcast Guest</h5>
+                                <p class="text-muted">Multiple Shows</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="achievement-item">
+                                <i class="fas fa-heart fa-2x text-primary mb-2"></i>
+                                <h5 class="fw-bold">Community Volunteer</h5>
+                                <p class="text-muted">Various Non-profits</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
