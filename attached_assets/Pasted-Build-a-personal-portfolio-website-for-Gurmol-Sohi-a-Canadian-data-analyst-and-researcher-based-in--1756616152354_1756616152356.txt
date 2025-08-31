@@ -1,0 +1,78 @@
+Build a personal portfolio website for Gurmol Sohi, a Canadian data analyst and researcher based in Calgary. The site should have the following pages:
+1. Home Page
+Welcome message and a brief intro: “Hi, I’m Gurmol Sohi—a data developer, researcher, and community builder.”
+Include links to my social platforms:
+LinkedIn - https://www.linkedin.com/in/gurmol-s/
+GitHub - https://github.com/gu12934
+Medium Blog - https://medium.com/@gurmolsofly12/how-the-covid-pandemic-inspired-my-pivot-into-tech-8a3143354246
+YouTube Channel - https://www.youtube.com/@gurmsinghtech
+Topmate Profile - https://topmate.io/gurmol_singh
+Tableau Visualizations - https://public.tableau.com/app/profile/gurmol.sohi/vizzes
+2. Projects Page
+ Showcase the following GitHub projects with short descriptions and preview links:
+SQL Project – LHL - https://github.com/gu12934/SQL-Project-LHL
+Final Capstone Project – LHL - https://github.com/gu12934/LHL_Final_Capstone_Project
+Tableau Dashboard Project - https://github.com/gu12934/LHL-Final-Project-Tableau
+Statistical Modelling Project - https://github.com/gu12934/-LHL-Statistical-Modelling-Project
+3. Experience Page
+ Include a professional summary and timeline of key milestones:
+Bachelor of Science in Biological Sciences, University of Calgary
+Currently pursuing Master of Science in Data Science
+Transitioned from pre-med to tech; now working as a Business Analyst at Halo Health
+Hackathon participant (Cybera Electron cohort, NeuroNexus)
+Board member of Sikh Youth Calgary and Mazboot Youth Initiative
+Volunteer with various non-profits
+Podcast guest on The Rejected Pre-Med Podcast and Leaders, Innovators and Big Ideas
+4. About Me Page
+ Summarize my journey and personality:
+Gurmol Sohi is a Canadian data analyst and researcher with a background in biological sciences. He’s active in Calgary’s tech startup scene and passionate about community building. From pre-med to data development, his story inspires others to pivot boldly. He’s a writer, hackathon innovator, and podcast guest who blends science, tech, and social impact.
+Also include links to published articles and features:
+Lighthouse Labs Success Story - https://www.lighthouselabs.ca/en/blog/success-story-gurmol-sohi
+STEM Fellowship COVID-19 Vaccine Hesitancy Research - https://medium.com/@gurmolsofly12/how-the-covid-pandemic-inspired-my-pivot-into-tech-8a3143354246
+https://www.linkedin.com/posts/careers-in-technology-and-innovation_are-you-considering-switching-careers-into-activity-7275162924426346497-Hct-/
+https://medium.com/@gurmolsofly12/venture-for-canada-vfc-2021-56ea05252de 
+Make the site responsive and clean, with a modern layout and easy navigation. Include a contact form or email link at the bottom of each page.
+Mention these bootcamps;
+Lighthouse Labs - Data Analytics Flex (Careers in Energy) � � Sept 2023-Feb 2024 SAIT Data Analytics (Tech Talent Careers) � � April 2022-Aug 2022 Alberta Machine Intelligence Institute (Amii) � � Dec 2021-March 2022 Npower Calgary (Junior Data Analyst) � � May 2021-August 2021  
+
+Here is a timeline of my experience:
+University of Calgary, Biological Science
+Bachelor of Science
+
+September 2015-June 2020
+HSBC Social Innovation Academy | Virtual — Research Fellow/Analyst
+Bootcamps for Change (BCFC) Case Study, Connect First Credit Union (CFCU) Case Study
+
+September 2020- April 2021
+Npower Calgary, Calgary, AB
+IBM Data Analyst Certificate, Google PM Certificate, DP-900, AZ-900, AI-900
+
+May 2021-August 2021
+Longview Systems Inc, Calgary, AB (REMOTE)
+System Consultant - Provide fully documented customer issues in a ticket management system, analyze the customer’s symptoms, determine the customer’s urgency, and where possible provide resolution to the customer’s issue
+
+August 2021 - December 2021
+Makerkids Leaside, Toronto, ON (REMOTE)
+Technical Instructor (Seasonal) - Teach MakerKids programming – including Robotics, Coding and Minecraft
+
+September 2021– Present
+Alberta Machine Intelligence Institute (AMII), Calgary, AB
+Machine Learning Technician I
+
+December 2021-March 2022
+Motionhall Inc, Vancouver, BC (REMOTE)
+Scientific Analyst- Studying and reviewing the mechanisms of action and scientific specifics of new medical innovations being developed by biotech companies around the globe
+
+December 2021 – March 2022
+Southern Alberta Institute of Technology SAIT, Calgary, AB
+Post-Dipolma Data Analytics
+
+April 2022-August 2022
+Cybera Inc, Calgary, AB (HYBRID)
+Applied Data Science Lab (ADSL) Intern - Computer Vision (Full time)- Developing computer vision models to calculate distance among objects and conduct object detection
+
+FYMAB Inc. – Data Science Intern (April 2024– June 2024)
+
+Nutrien Inc - Data Science Intern( Jan 2025 – April 2025 )
+
+Makerkids Leaside - Technical Instructor (Sept 2021 – present)
